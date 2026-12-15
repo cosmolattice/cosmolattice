@@ -81,8 +81,8 @@ namespace TempLat
 
                 // We set the amplitude of the gauge links to unity (gauge fields to 0).
                 ForLoop(i, 1, Model::NDim, ForLoop(a, 1, 3, model.fldSU2(n)(i)(a) = 0;););
-                // Recompute c0 = sqrt(1 - 0 - 0 - 0) = 1 for all gauge links.
-                ForLoop(i, 1, Model::NDim, model.fldSU2(n)(i).unitarize();););
+                // c0 = 1 for all gauge links.
+                ForLoop(i, 1, Model::NDim, model.fldSU2(n)(i)(0_c) = 1;););
         // @endlabel
       }
     }
@@ -176,7 +176,7 @@ namespace TempLat
           ForLoop(a, 0, 3,
                   model.piSU2Doublet(i)(a).inFourierSpace() =
                       -Constants::I<T> * omega0 * amplitudes(a) * (leftPhases(a) - rightPhases(a)) / sqrt(T(2)) / sqrt(T(2)) -
-                      aDot * model.fldSU2Doublet(i)(a).inFourierSpace() / sqrt(T(2));
+                      aDot * model.fldSU2Doublet(i)(a).inFourierSpace();
 
                   model.piSU2Doublet(i)(a).inFourierSpace().setZeroMode(0);
                   // Sets the zero mode to 0.

@@ -57,7 +57,7 @@ set(TEMPLAT_REPO
     https://github.com/cosmolattice/templat.git
     CACHE STRING "Git repository of TempLat to use (e.g. your own fork)")
 set(TEMPLAT_BRANCH
-    v1.0.2
+    v1.1.0
     CACHE STRING "Branch of TempLat to use")
 FetchContent_Declare(
   TempLat
