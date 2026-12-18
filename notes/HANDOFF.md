@@ -83,7 +83,9 @@ cd ../notes && pdflatex implementation_report.tex && pdflatex implementation_rep
    - Program units equal FT's: k/ω* = κ, program time = z.
    - Runs at Lamé band centres q = 8, 128, 2048: μ_max = 0.238, main band edge κ₊ = 0.70, 1.28, 2.39.
    - Final ρ_GW/ρ = 8.9e-5, 3.7e-5, 5.9e-6, i.e. ∝ q^−0.49 (FT linear estimate: −1/2). Peak Ω_GW is 1.5–4× above FT's upper envelopes.
-   - Only q=8 is resolved. For q=2048 the hunchback (κ≈43) is above k_Nyq=32. Next: N=128 for q=128 and 2048 (≈5.5 h and 10 h here).
+   - Only q=8 is resolved. For q=2048 the hunchback (κ≈43) is above k_Nyq=32.
+   - q=128 at N=128 (same kIR=0.5, so k_max 28 → 55; `runs/qscan_T_k4/q128_N128/`, 5.1 h here): final ρ_GW/ρ = 2.3e-5, 37% below N=64 (3.7e-5). The IR GW peak stays at κ≈1 and its height changes by ~10%, so the IR peak is converged but the total ρ_GW is not. The notebook (Sec. 8) does not include this run yet.
+   - Next: N=128 for q=2048 (≈10 h here).
    - Speed on this laptop: N=64 with GWs ≈ 0.08 s/step, much faster than the 0.33 s/step extrapolated from the 8-core machine.
 
 6. **PLI sensitivity curves (notebook Sec. 7, also used in Sec. 8).** Cavity: R=5 m, L=1 m, B0=5 T, Q=1e5.
