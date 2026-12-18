@@ -1115,6 +1115,47 @@ for q in QSCAN:
         lo, hi = ft_env_hb(q); s += f" {meas[q]['hb'][0]:15.1f} {meas[q]['hb'][1]:9.2e} {lo:9.1e}-{hi:9.1e}"
     print(s)"""))
 
+cells.append(md(r"""### Resolution check: $q=128$ at $N=64$ and $N=128$
+Same $k_{\rm IR}=0.5$, $dt=0.01$ and $g$; $N=128$ doubles $k_{\rm Nyq}$ from 16 to 32, above FT's $\kappa_{\rm hb}\simeq9.7$ (`runs/qscan_T_k4/q128_N128/`, 5.1 h on this laptop). (a) Final $\Omega_{\rm GW}(\kappa)$, dotted lines at each $k_{\rm Nyq}$, FT bands as above. (b) $\rho_{\rm GW}/\rho_{\rm tot}$ (solid) and the Friedmann-constraint violation (dashed). The other panels of this section use the $N=64$ run for all three $q$."""))
+cells.append(code(r"""N128 = "T k=4 q=128 N=128"
+RES_DIR = os.path.join(BASE, "qscan_T_k4/q128_N128")
+if 128 in QSCAN and os.path.exists(os.path.join(RES_DIR, "done")):
+    RUNS[N128] = RES_DIR
+    data[N128] = load_run(RES_DIR)
+    RES = {QNAME[128]: (r"$N=64$", "#F0A06E"), N128: (r"$N=128$", "#7F3300")}
+    fig, axes = plt.subplots(1, 2, figsize=(14, 5), layout="constrained")
+    for name, (lab_n, c) in RES.items():
+        r = data[name]; b = r["S_gw"][-1]; m = b[:, 1] > 0
+        kny = lattice_range(name)[1]
+        axes[0].loglog(b[m, 0], b[m, 1], color=c, lw=2, label=lab_n)
+        axes[0].axvline(kny, color=c, ls=":", lw=1.2)
+        GW = r["GW"]; m = GW["t"] > 0
+        axes[1].semilogy(GW["t"][m], GW["rhoGW_over_rho"][m], color=c, lw=2, label=rf"$\rho_{{\rm GW}}/\rho$, {lab_n}")
+        cons = r["cons"]
+        axes[1].semilogy(cons["t"][1:], np.abs(cons["rel_diff_friedmann"][1:]), color=c, lw=1, ls="--",
+                         label=rf"Friedmann violation, {lab_n}")
+    ax = axes[0]
+    ax.axhspan(*ft_env_12(128), color="0.5", alpha=0.15, lw=0, label=r"FT, $\Omega_{\rm GW}(\kappa_{1,2})$")
+    ax.axhspan(*ft_env_hb(128), facecolor="none", edgecolor="0.4", hatch="///", lw=0, label=r"FT, $\Omega_{\rm GW}(\kappa_{\rm hb})$")
+    ax.axvline(kappa_hb(128), color="k", ls="-.", lw=1)
+    ax.set_xlim(0.4, 60); ax.set_ylim(1e-11, 1e-4)
+    ax.set_xlabel(r"$\kappa=k/\omega_*$"); ax.set_ylabel(r"$\Omega_{\rm GW}(\kappa)$, final")
+    ax.legend(loc="lower left", fontsize=9)
+    axes[1].set_xlabel(r"$z=\omega_*\eta$"); axes[1].set_ylim(1e-8, 1e-2); axes[1].legend(loc="lower right", fontsize=9)
+    panel_labels(axes, x=0.03, y=0.97)
+
+    print(f"{'N':>4s} {'k_Nyq':>6s} {'rhoGW/rho':>10s} {'<.> z>150':>10s} {'IR peak: kappa':>14s} {'Omega':>9s} "
+          f"{'hb window: kappa':>16s} {'Omega':>9s} {'max Friedmann':>13s}")
+    for name, (lab_n, c) in RES.items():
+        r = data[name]; b = r["S_gw"][-1]; GW = r["GW"]
+        ir = window_peak(b, 1, 6); hb = window_peak(b, 0.6 * kappa_hb(128), 1.6 * kappa_hb(128))
+        late = GW["t"] > 150
+        print(f"{read_params(RUNS[name])['N'][0]:>4s} {lattice_range(name)[1]:6.0f} {GW['rhoGW_over_rho'][-1]:10.2e} "
+              f"{GW['rhoGW_over_rho'][late].mean():10.2e} {ir[0]:14.2f} {ir[1]:9.2e} {hb[0]:16.1f} {hb[1]:9.2e} "
+              f"{np.abs(r['cons']['rel_diff_friedmann']).max():13.1e}")
+else:
+    print("q=128 N=128 run not found; skipped")"""))
+
 cells.append(md(r"""### GW background today and the cavity comparison of Sec. 7
 Left: $h^2\Omega_{\rm GW}(f)$ today (Sec. 5 redshift; for $k=4$, $w\simeq1/3$ throughout, so instant RD after the run is accurate). Right: $h_c(f)$ against $h_{\rm det}(f)$ of the paper's $R=5$ m cavity (Sec. 7). The printed table gives the peak today and the integrated $\mathcal P_{\rm RMS}$ in that cavity."""))
 cells.append(code(r"""names = [QNAME[q] for q in QSCAN] + [REF]
@@ -1175,16 +1216,16 @@ cells.append(md(r"""### Discussion
 **Dynamics.** All three runs reach backreaction at $z\simeq60$–80, as expected from the common Floquet exponent $\mu_{\max}\simeq0.24$. GW production saturates right after: $z\simeq80$ for $q=8$, 128; slower growth up to $z\sim200$ for $q=2048$. By $z=300$, $\chi$ holds 35–50% of the energy and $w\simeq1/3$ ($w=0.31$ for $q=2048$). The Friedmann violation stays $\le1.3\times10^{-3}$.
 
 **Amplitude against $q$.**
-- The final GW energy fraction decreases with $q$: $\rho_{\rm GW}/\rho=8.9\times10^{-5}$, $3.7\times10^{-5}$, $5.9\times10^{-6}$. A power-law fit gives **$\rho_{\rm GW}/\rho\simeq3.0\times10^{-5}\,(q/100)^{-0.49}$**, in agreement with the $q^{-1/2}$ of FT's linear (Bose-sphere) estimate.
+- The final GW energy fraction decreases with $q$: $\rho_{\rm GW}/\rho=8.9\times10^{-5}$, $3.7\times10^{-5}$, $5.9\times10^{-6}$. A power-law fit gives **$\rho_{\rm GW}/\rho\simeq3.0\times10^{-5}\,(q/100)^{-0.49}$**, in agreement with the $q^{-1/2}$ of FT's linear (Bose-sphere) estimate. Using the $N=128$ value for $q=128$ ($2.3\times10^{-5}$) leaves the exponent at $-0.49$ and lowers the prefactor to $2.6\times10^{-5}$.
 - The peak $\Omega_{\rm GW}^{(\rm f)}$ follows the same trend. It sits 1.5–4 times above FT's upper envelope (e.g. $1.5\times10^{-5}$ against $\le5.1\times10^{-6}$ for $q=128$).
-- Likely causes: our coarser lattice ($N=64$ against FT's $N=256$), with GW power piling up near $k_{\rm Nyq}$; and our peak definition (the window maximum of a rather flat spectrum, not FT's identified $\kappa_{1,2}$ peaks).
+- Likely causes: our coarser lattice ($N=64$ against FT's $N=256$), with GW power piling up near $k_{\rm Nyq}$ (confirmed for $q=128$ by the resolution check above); and our peak definition (the window maximum of a rather flat spectrum, not FT's identified $\kappa_{1,2}$ peaks).
 
 **Spectral shape.**
 - For $q=8$ the spectrum is fully resolved: a broad maximum at $\kappa\simeq1$–1.5, falling well before $k_{\rm Nyq}$.
-- For $q=128$ it is flat ($\Omega_{\rm GW}\sim10^{-5}$) from $\kappa\simeq0.5$ to the cutoff. It has a shoulder near $\kappa\simeq7$, below FT's $\kappa_{\rm hb}\simeq9.7$, and drops at $k_{\rm Nyq}=16$.
+- For $q=128$ at $N=64$ it is flat ($\Omega_{\rm GW}\sim10^{-5}$) from $\kappa\simeq0.5$ to the cutoff, with a shoulder near $\kappa\simeq7$ and a drop at $k_{\rm Nyq}=16$. At $N=128$ ($k_{\rm Nyq}=32$) the spectrum agrees with $N=64$ for $1\lesssim\kappa\lesssim4$ (IR peak at $\kappa=1$: $1.4\times10^{-5}$ against $1.5\times10^{-5}$), but the shoulder is gone: $\Omega_{\rm GW}$ falls smoothly from $\kappa\simeq4$ and drops below $10^{-6}$ at $\kappa\simeq17$, with no distinct hunchback at FT's $\kappa_{\rm hb}\simeq9.7$. The $N=64$ excess at $4\lesssim\kappa\lesssim16$ is therefore UV pile-up, and $\rho_{\rm GW}/\rho$ (mean over $z>150$) drops by 40%, from $5.1\times10^{-5}$ to $3.0\times10^{-5}$. The lowest bin ($\kappa=0.5$, a handful of modes) also differs by a factor 4.
 - For $q=2048$ the IR peak is a single-bin spike at $\kappa=3$ ($k_{\rm IR}=1$), and the UV part piles up against $k_{\rm Nyq}=32<\kappa_{\rm hb}\simeq43$. Neither feature is reliable.
 
-So far only the $q=8$ run is converged in shape. $q=128$ and especially $q=2048$ need $N=128$–256: larger $k_{\rm Nyq}$ at the same or smaller $k_{\rm IR}$.
+So $q=8$ is converged in shape, $q=128$ is converged in its IR peak but its total $\rho_{\rm GW}$ moved by 40% between $N=64$ and 128 (an $N=256$ run would show whether it has settled), and $q=2048$ still needs $N=128$–256: larger $k_{\rm Nyq}$ at the same or smaller $k_{\rm IR}$.
 
 **Today.**
 - For $k=4$ the redshift is clean ($w=1/3$ from the start, $\epsilon_{\rm i}=1$): $h^2\Omega_{\rm GW}\simeq1.6\times10^{-5}\,\Omega_{\rm GW}^{(\rm f)}$.
@@ -1192,7 +1233,7 @@ So far only the $q=8$ run is converged in shape. $q=128$ and especially $q=2048$
 - Weaker coupling therefore gives a **larger** and lower-frequency signal, as in FT. With the Sec. 7 assumptions, the integrated cavity power in the $R=5$ m cavity is $\mathcal P_{\rm RMS}\simeq8\times10^{-11}$, $9\times10^{-12}$, $8\times10^{-13}$ W (80–8000 times $P_{\rm det}$). It is dominated by the lowest cavity resonances, which fall on the IR end of these spectra; the caveats of Sec. 7 apply.
 
 **Next steps.**
-- $N=128$ reruns of $q=128$ and $q=2048$ (about 5.5 h and 10 h on this laptop).
+- $N=128$ rerun of $q=2048$ (about 10 h on this laptop; $q=128$ at $N=128$ took 5.1 h).
 - Off-centre $q$ values (e.g. $q\simeq4.5$, 40, 600) to see the band oscillation of $\Omega_{\rm GW}$ reported by FT."""))
 
 cells.append(md(r"""## Notes and caveats
