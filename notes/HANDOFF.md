@@ -30,9 +30,11 @@ Then simulate preheating with GWs and redshift the GW spectra to today, followin
 | `notes/inflation_models.tex/.pdf` | Physics note: data, viable models, V, V′, V″, benchmarks table |
 | `notes/implementation_report.tex/.pdf` | How it was built, files, parameter choices, validation, and the derivation of the GW redshift to today (f, h²Ω_GW) |
 | `runs/E_starobinsky_gw/`, `runs/T_k2_a1_gw/` | Preheating runs with GWs (`run.in` + full output) |
-| `runs/attractor_runs.ipynb` | Executed notebook: energies, w, field/GW spectra, Sec. 5 with today's f and h²Ω_GW, Sec. 6 the benchmark set |
+| `runs/attractor_runs.ipynb` | Executed notebook: energies, w, field/GW spectra, Sec. 5 with today's f and h²Ω_GW, Sec. 6 the benchmark set, Sec. 7 comparison with resonant EM cavities (arXiv:2203.15668; needs scipy), Sec. 8 the T k=4 q-scan |
 | `runs/run_benchmarks.sh` | Generic driver: copies `models/parameter-files/attractor<name>.in` to `runs/benchmarks/<name>/run.in`, applies `-- key=value` overrides, runs, skips finished runs (`done` file) |
 | `runs/run_preheating_batch.sh` | The benchmark preheating batch (per-run g, dt, tMax, with the reasoning in comments) |
+| `models/parameter-files/attractorT_k4_a1.in` | T-model k=4, κ=1, α=1, N*=55.8 (n_s=0.9633, r=0.0039, λ=1.679e-10) |
+| `runs/run_qscan_T_k4.sh`, `runs/qscan_T_k4/q{8,128,2048}/` | q-scan driver (per-q kIR, kCutOff, dt; g from q) and outputs, `batch.log` |
 | `runs/benchmarks/` | Outputs of that batch + reference/failed runs (`E_k4_a1_dt0p01`, `E_k6_a1_q10_kIR0p5`, `selfres_E_k6_a1`), `batch.log`, `summarize.py` |
 | `runs/make_notebook.py` | Generates the notebook. **Edit this, not the .ipynb**, then rebuild (see below) |
 
@@ -76,6 +78,19 @@ cd ../notes && pdflatex implementation_report.tex && pdflatex implementation_rep
    - Broad resonance until t̃≈60–70, then backreaction; w reaches 0.25–0.27.
    - Final ρ_GW/ρ: 7.8e-5 (E) and 1.0e-4 (T).
    - Today, with instant RD after the run: peak f ≈ 2.6e9 Hz with h²Ω ≈ 1.6e-9 (E); peak f ≈ 1.35e9 Hz with h²Ω ≈ 2.1e-9 (T).
+
+5. **T k=4 q-scan (2026-10-07, this laptop, 2 threads, 2.3 h total).** q ≡ g²/λ_φ (Lamé convention of 1707.04533, = 4 q₀ of `run_preheating_batch.sh`), λ_φ = 3λc⁴, so g = √(qλ/12)/α.
+   - Program units equal FT's: k/ω* = κ, program time = z.
+   - Runs at Lamé band centres q = 8, 128, 2048: μ_max = 0.238, main band edge κ₊ = 0.70, 1.28, 2.39.
+   - Final ρ_GW/ρ = 8.9e-5, 3.7e-5, 5.9e-6, i.e. ∝ q^−0.49 (FT linear estimate: −1/2). Peak Ω_GW is 1.5–4× above FT's upper envelopes.
+   - Only q=8 is resolved. For q=2048 the hunchback (κ≈43) is above k_Nyq=32. Next: N=128 for q=128 and 2048 (≈5.5 h and 10 h here).
+   - Speed on this laptop: N=64 with GWs ≈ 0.08 s/step, much faster than the 0.33 s/step extrapolated from the 8-core machine.
+
+6. **PLI sensitivity curves (notebook Sec. 7, also used in Sec. 8).** Cavity: R=5 m, L=1 m, B0=5 T, Q=1e5.
+   - (a) PLI of the paper's own criterion, 𝒫_RMS = 1e-14 W, with no noise model: h²Ω ~ 1e-17 at 30–100 MHz, and all preheating spectra are above it.
+   - (b) Our thermal-noise model: fluctuation–dissipation per mode, T_cav = 1 K, 2 co-located cavities, 1 yr, SNR = 1. It uses a mode expansion projected with 1/N_k, because the paper's projection depends on the eigenfunction normalization; that normalization cancels in S_n.
+   - Results of (b): √S_n ≥ 3e-23 /√Hz, h ~ 1e-21 per resonance bandwidth, PLI h²Ω ≈ 2e7 at 100 MHz. Signals reach SNR ≤ 5e-17.
+   - The thermal rms of the paper's observable (first-order induced power) is 11 W at 1 K, and 0.34 W from zero-point alone, against the assumed P_det = 1e-14 W.
 
 ## Known limitations / open tasks
 - **Runs are UV-limited:** spectra pile up near k_max ≈ 28 ω*, and the GW peak (k≈17) is close to it. Rerun at **N=128–256 with the same k_IR** before quoting numbers (N=128 ≈ 8× slower).

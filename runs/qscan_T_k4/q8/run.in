@@ -1,0 +1,42 @@
+# attractorT "k4_a1" (undeformed, kappa = 1; preheating q-scan, see runs/run_qscan_T_k4.sh) (arXiv:2510.18656, see notes/inflation_models.tex Table 2)
+# Generated with: python3 notes/attractor_ics.py T --alpha 1 --k 4 --kappa 1 --nstar 55.8
+# T-model alphaAtt=1.0 k=4 kappa=1.0 N*=55.8
+# slow roll at x_*=6.9619: ns=0.9633 r=0.00394;  x_end=1.5244, H_end=5.9038e+12 GeV
+# Program units: x = phi/MPl, omegaStar = oscillation frequency at the initial amplitude,
+# alpha = 3(k-2)/(k+2). Lattice settings are a starting point and should be tuned.
+
+#Output
+outputfile = ./
+print_headers = true
+overwriteFiles = false
+
+#Evolution
+expansion = true
+evolver = VV2
+
+#Lattice
+N = 64
+dt=0.02 # override
+kIR=0.25 # override
+
+#Times
+tOutputFreq = 0.5
+tOutputInfreq=5 # override
+tOutputRareFreq = 20
+tMax=300 # override
+
+#IC
+kCutOff=4 # override
+initial_amplitudes = 3.711851e+18 0 # GeV
+initial_momenta = -2.033030e+31 0 # GeV^2
+
+#Model Parameters
+lambda = 1.679330e-10
+alphaAtt = 1.0
+k = 4
+kappa = 1.0
+g=1.0581e-05 # override
+
+#GWs
+withGWs=true # override
+GWprojectorType = 1

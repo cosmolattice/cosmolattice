@@ -1,0 +1,1872 @@
+[34m(0.000s) 
+[0mUsing FFTW backend for FFTs.
+
+[34m(0.000s) MPI Rank 0 - memorytoolbox.h:209 -->
+[0mUsing the following domain decomposition:(1 1 1 ).
+[34m(0.027s) cosmolattice.cpp:103 -->
+[0mModel name: attractorT
+[34m(0.027s) cosmolattice.cpp:110 -->
+[0mThis simulation will run with the following parameters: 
+Important parameters:
+
+                   N       64                  
+             withGWs       true                
+           expansion       true                
+                tMax       300                 
+          doLFforGWs       true                
+                  dt       0.005               
+     tOutputRareFreq       20                  
+             evolver       VV2                 
+                 kIR       1.0                 
+       tOutputInfreq       5                   
+             kCutOff       16                  
+                  t0       0                   
+         tOutputFreq       0.5                 
+
+
+Other parameters:
+
+   tNonLinearAxionU1       -1                  
+             ext_PS0       ✖                 
+measureDefectsStructure       false               
+         doDiffusion       false               
+ saveUnbinnedSpectra       false               
+        flagChiralPS       false               
+          PS_version       1                   
+           tolerance       -1                  
+         hdf5Spectra       false               
+        hdf5Averages       false               
+           deltaKBin       1                   
+    spectraVerbosity       0                   
+measureDefectsEnergies       false               
+     snap_uppercoord       64 64 64 64 64 64 64 64 64 64
+            baseSeed       2940163189          
+         tOutputVerb       0.5                 
+             ext_PS1       ✖                 
+           snapshots       ✖ ✖ ✖ ✖ ✖ ✖ ✖ ✖ ✖ ✖ ✖ ✖ ✖ ✖ ✖
+      snap_stepcoord       1 1 1 1 1 1 1 1 1 1 
+     initial_momenta       -2.033030e+31 0     
+     fixedBackground       false               
+                   k       4                   
+             PS_type       1                   
+           ICtype_U1       Default             
+          outputfile       ./                  
+              lambda       1.679330e-10        
+      overwriteFiles       true                
+        fn_verbosity       0                   
+         tBackupFreq       -1                  
+               kappa       1.0                 
+               input       run.in              
+     snap_lowercoord       0 0 0 0 0 0 0 0 0 0 
+            alphaAtt       1.0                 
+       hdf5FlushFreq       10                  
+            ICtype_S       Default             
+                   g       1.6929e-04          
+       appendToFiles       false               
+     GWprojectorType       1                   
+              flagON       false               
+       print_headers       true                
+            load_dir       ✖                 
+                  a0       1                   
+  initial_amplitudes       3.711851e+18 0      
+
+[34m(0.331s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 0 done. Current time:0
+
+[34m(8.954s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 100 done. Current time:0.5
+
+[34m(16.920s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 200 done. Current time:1
+
+[34m(24.857s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 300 done. Current time:1.5
+
+[34m(32.439s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 400 done. Current time:2
+
+[34m(39.892s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 500 done. Current time:2.5
+
+[34m(47.383s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 600 done. Current time:3
+
+[34m(54.904s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 700 done. Current time:3.5
+
+[34m(62.872s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 800 done. Current time:4
+
+[34m(70.943s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 900 done. Current time:4.5
+
+[34m(79.090s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 1000 done. Current time:5
+
+[34m(86.615s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 1100 done. Current time:5.5
+
+[34m(94.162s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 1200 done. Current time:6
+
+[34m(101.645s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 1300 done. Current time:6.5
+
+[34m(109.044s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 1400 done. Current time:7
+
+[34m(116.470s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 1500 done. Current time:7.5
+
+[34m(124.032s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 1600 done. Current time:8
+
+[34m(131.451s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 1700 done. Current time:8.5
+
+[34m(138.951s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 1800 done. Current time:9
+
+[34m(146.394s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 1900 done. Current time:9.5
+
+[34m(153.885s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 2000 done. Current time:10
+
+[34m(161.324s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 2100 done. Current time:10.5
+
+[34m(168.830s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 2200 done. Current time:11
+
+[34m(176.474s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 2300 done. Current time:11.5
+
+[34m(183.984s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 2400 done. Current time:12
+
+[34m(191.470s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 2500 done. Current time:12.5
+
+[34m(199.022s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 2600 done. Current time:13
+
+[34m(206.545s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 2700 done. Current time:13.5
+
+[34m(214.060s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 2800 done. Current time:14
+
+[34m(221.503s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 2900 done. Current time:14.5
+
+[34m(229.013s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 3000 done. Current time:15
+
+[34m(236.505s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 3100 done. Current time:15.5
+
+[34m(244.172s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 3200 done. Current time:16
+
+[34m(251.626s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 3300 done. Current time:16.5
+
+[34m(259.081s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 3400 done. Current time:17
+
+[34m(266.528s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 3500 done. Current time:17.5
+
+[34m(273.970s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 3600 done. Current time:18
+
+[34m(281.506s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 3700 done. Current time:18.5
+
+[34m(289.071s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 3800 done. Current time:19
+
+[34m(296.577s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 3900 done. Current time:19.5
+
+[34m(304.224s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 4000 done. Current time:20
+
+[34m(311.734s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 4100 done. Current time:20.5
+
+[34m(319.273s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 4200 done. Current time:21
+
+[34m(326.901s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 4300 done. Current time:21.5
+
+[34m(334.406s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 4400 done. Current time:22
+
+[34m(341.830s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 4500 done. Current time:22.5
+
+[34m(349.301s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 4600 done. Current time:23
+
+[34m(356.758s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 4700 done. Current time:23.5
+
+[34m(364.206s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 4800 done. Current time:24
+
+[34m(371.623s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 4900 done. Current time:24.5
+
+[34m(379.118s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 5000 done. Current time:25
+
+[34m(386.554s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 5100 done. Current time:25.5
+
+[34m(393.976s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 5200 done. Current time:26
+
+[34m(401.455s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 5300 done. Current time:26.5
+
+[34m(408.977s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 5400 done. Current time:27
+
+[34m(416.467s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 5500 done. Current time:27.5
+
+[34m(424.020s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 5600 done. Current time:28
+
+[34m(431.607s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 5700 done. Current time:28.5
+
+[34m(439.134s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 5800 done. Current time:29
+
+[34m(446.637s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 5900 done. Current time:29.5
+
+[34m(454.204s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 6000 done. Current time:30
+
+[34m(461.589s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 6100 done. Current time:30.5
+
+[34m(469.033s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 6200 done. Current time:31
+
+[34m(476.457s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 6300 done. Current time:31.5
+
+[34m(483.907s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 6400 done. Current time:32
+
+[34m(491.324s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 6500 done. Current time:32.5
+
+[34m(498.793s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 6600 done. Current time:33
+
+[34m(506.209s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 6700 done. Current time:33.5
+
+[34m(513.684s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 6800 done. Current time:34
+
+[34m(521.218s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 6900 done. Current time:34.5
+
+[34m(528.801s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 7000 done. Current time:35
+
+[34m(536.359s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 7100 done. Current time:35.5
+
+[34m(543.878s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 7200 done. Current time:36
+
+[34m(551.425s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 7300 done. Current time:36.5
+
+[34m(558.989s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 7400 done. Current time:37
+
+[34m(566.564s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 7500 done. Current time:37.5
+
+[34m(573.990s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 7600 done. Current time:38
+
+[34m(581.408s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 7700 done. Current time:38.5
+
+[34m(588.876s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 7800 done. Current time:39
+
+[34m(596.331s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 7900 done. Current time:39.5
+
+[34m(603.868s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 8000 done. Current time:40
+
+[34m(611.304s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 8100 done. Current time:40.5
+
+[34m(618.715s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 8200 done. Current time:41
+
+[34m(626.168s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 8300 done. Current time:41.5
+
+[34m(633.961s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 8400 done. Current time:42
+
+[34m(641.442s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 8500 done. Current time:42.5
+
+[34m(648.944s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 8600 done. Current time:43
+
+[34m(656.464s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 8700 done. Current time:43.5
+
+[34m(664.049s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 8800 done. Current time:44
+
+[34m(671.591s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 8900 done. Current time:44.5
+
+[34m(679.210s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 9000 done. Current time:45
+
+[34m(686.794s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 9100 done. Current time:45.5
+
+[34m(694.222s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 9200 done. Current time:46
+
+[34m(701.628s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 9300 done. Current time:46.5
+
+[34m(709.093s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 9400 done. Current time:47
+
+[34m(716.580s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 9500 done. Current time:47.5
+
+[34m(723.986s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 9600 done. Current time:48
+
+[34m(731.517s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 9700 done. Current time:48.5
+
+[34m(738.950s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 9800 done. Current time:49
+
+[34m(746.466s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 9900 done. Current time:49.5
+
+[34m(754.038s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 10000 done. Current time:50
+
+[34m(761.539s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 10100 done. Current time:50.5
+
+[34m(769.028s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 10200 done. Current time:51
+
+[34m(776.517s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 10300 done. Current time:51.5
+
+[34m(784.028s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 10400 done. Current time:52
+
+[34m(791.528s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 10500 done. Current time:52.5
+
+[34m(799.033s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 10600 done. Current time:53
+
+[34m(806.518s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 10700 done. Current time:53.5
+
+[34m(813.925s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 10800 done. Current time:54
+
+[34m(821.331s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 10900 done. Current time:54.5
+
+[34m(828.812s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 11000 done. Current time:55
+
+[34m(836.252s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 11100 done. Current time:55.5
+
+[34m(843.672s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 11200 done. Current time:56
+
+[34m(851.121s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 11300 done. Current time:56.5
+
+[34m(858.578s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 11400 done. Current time:57
+
+[34m(866.092s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 11500 done. Current time:57.5
+
+[34m(873.602s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 11600 done. Current time:58
+
+[34m(881.126s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 11700 done. Current time:58.5
+
+[34m(888.932s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 11800 done. Current time:59
+
+[34m(896.763s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 11900 done. Current time:59.5
+
+[34m(904.423s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 12000 done. Current time:60
+
+[34m(911.952s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 12100 done. Current time:60.5
+
+[34m(919.428s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 12200 done. Current time:61
+
+[34m(926.921s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 12300 done. Current time:61.5
+
+[34m(934.421s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 12400 done. Current time:62
+
+[34m(941.840s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 12500 done. Current time:62.5
+
+[34m(949.351s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 12600 done. Current time:63
+
+[34m(956.769s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 12700 done. Current time:63.5
+
+[34m(964.178s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 12800 done. Current time:64
+
+[34m(971.637s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 12900 done. Current time:64.5
+
+[34m(979.252s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 13000 done. Current time:65
+
+[34m(986.800s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 13100 done. Current time:65.5
+
+[34m(994.284s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 13200 done. Current time:66
+
+[34m(1001.771s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 13300 done. Current time:66.5
+
+[34m(1009.301s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 13400 done. Current time:67
+
+[34m(1016.816s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 13500 done. Current time:67.5
+
+[34m(1024.412s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 13600 done. Current time:68
+
+[34m(1031.905s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 13700 done. Current time:68.5
+
+[34m(1039.377s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 13800 done. Current time:69
+
+[34m(1046.894s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 13900 done. Current time:69.5
+
+[34m(1054.405s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 14000 done. Current time:70
+
+[34m(1061.814s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 14100 done. Current time:70.5
+
+[34m(1069.283s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 14200 done. Current time:71
+
+[34m(1076.721s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 14300 done. Current time:71.5
+
+[34m(1084.184s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 14400 done. Current time:72
+
+[34m(1091.706s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 14500 done. Current time:72.5
+
+[34m(1099.211s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 14600 done. Current time:73
+
+[34m(1106.721s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 14700 done. Current time:73.5
+
+[34m(1114.255s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 14800 done. Current time:74
+
+[34m(1121.762s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 14900 done. Current time:74.5
+
+[34m(1129.348s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 15000 done. Current time:75
+
+[34m(1136.869s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 15100 done. Current time:75.5
+
+[34m(1144.368s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 15200 done. Current time:76
+
+[34m(1151.820s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 15300 done. Current time:76.5
+
+[34m(1159.315s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 15400 done. Current time:77
+
+[34m(1166.754s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 15500 done. Current time:77.5
+
+[34m(1174.207s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 15600 done. Current time:78
+
+[34m(1181.603s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 15700 done. Current time:78.5
+
+[34m(1189.115s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 15800 done. Current time:79
+
+[34m(1196.523s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 15900 done. Current time:79.5
+
+[34m(1204.104s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 16000 done. Current time:80
+
+[34m(1211.607s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 16100 done. Current time:80.5
+
+[34m(1219.103s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 16200 done. Current time:81
+
+[34m(1226.723s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 16300 done. Current time:81.5
+
+[34m(1234.255s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 16400 done. Current time:82
+
+[34m(1241.770s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 16500 done. Current time:82.5
+
+[34m(1249.250s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 16600 done. Current time:83
+
+[34m(1256.765s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 16700 done. Current time:83.5
+
+[34m(1264.307s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 16800 done. Current time:84
+
+[34m(1271.740s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 16900 done. Current time:84.5
+
+[34m(1279.253s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 17000 done. Current time:85
+
+[34m(1286.806s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 17100 done. Current time:85.5
+
+[34m(1294.239s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 17200 done. Current time:86
+
+[34m(1301.672s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 17300 done. Current time:86.5
+
+[34m(1309.132s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 17400 done. Current time:87
+
+[34m(1316.666s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 17500 done. Current time:87.5
+
+[34m(1324.189s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 17600 done. Current time:88
+
+[34m(1331.743s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 17700 done. Current time:88.5
+
+[34m(1339.229s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 17800 done. Current time:89
+
+[34m(1346.804s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 17900 done. Current time:89.5
+
+[34m(1354.389s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 18000 done. Current time:90
+
+[34m(1361.897s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 18100 done. Current time:90.5
+
+[34m(1369.398s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 18200 done. Current time:91
+
+[34m(1376.907s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 18300 done. Current time:91.5
+
+[34m(1384.372s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 18400 done. Current time:92
+
+[34m(1391.804s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 18500 done. Current time:92.5
+
+[34m(1399.219s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 18600 done. Current time:93
+
+[34m(1406.781s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 18700 done. Current time:93.5
+
+[34m(1414.207s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 18800 done. Current time:94
+
+[34m(1421.648s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 18900 done. Current time:94.5
+
+[34m(1429.164s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 19000 done. Current time:95
+
+[34m(1436.602s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 19100 done. Current time:95.5
+
+[34m(1444.195s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 19200 done. Current time:96
+
+[34m(1452.117s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 19300 done. Current time:96.5
+
+[34m(1459.650s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 19400 done. Current time:97
+
+[34m(1467.182s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 19500 done. Current time:97.5
+
+[34m(1474.680s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 19600 done. Current time:98
+
+[34m(1482.241s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 19700 done. Current time:98.5
+
+[34m(1489.773s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 19800 done. Current time:99
+
+[34m(1497.271s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 19900 done. Current time:99.5
+
+[34m(1504.806s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 20000 done. Current time:100
+
+[34m(1512.263s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 20100 done. Current time:100.5
+
+[34m(1519.683s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 20200 done. Current time:101
+
+[34m(1527.215s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 20300 done. Current time:101.5
+
+[34m(1534.669s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 20400 done. Current time:102
+
+[34m(1542.085s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 20500 done. Current time:102.5
+
+[34m(1549.577s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 20600 done. Current time:103
+
+[34m(1557.163s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 20700 done. Current time:103.5
+
+[34m(1564.686s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 20800 done. Current time:104
+
+[34m(1572.202s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 20900 done. Current time:104.5
+
+[34m(1579.805s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 21000 done. Current time:105
+
+[34m(1587.325s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 21100 done. Current time:105.5
+
+[34m(1594.842s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 21200 done. Current time:106
+
+[34m(1602.332s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 21300 done. Current time:106.5
+
+[34m(1609.854s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 21400 done. Current time:107
+
+[34m(1617.424s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 21500 done. Current time:107.5
+
+[34m(1624.880s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 21600 done. Current time:108
+
+[34m(1632.301s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 21700 done. Current time:108.5
+
+[34m(1639.756s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 21800 done. Current time:109
+
+[34m(1647.293s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 21900 done. Current time:109.5
+
+[34m(1654.793s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 22000 done. Current time:110
+
+[34m(1662.225s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 22100 done. Current time:110.5
+
+[34m(1669.668s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 22200 done. Current time:111
+
+[34m(1677.175s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 22300 done. Current time:111.5
+
+[34m(1684.721s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 22400 done. Current time:112
+
+[34m(1692.256s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 22500 done. Current time:112.5
+
+[34m(1699.726s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 22600 done. Current time:113
+
+[34m(1707.252s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 22700 done. Current time:113.5
+
+[34m(1714.752s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 22800 done. Current time:114
+
+[34m(1722.264s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 22900 done. Current time:114.5
+
+[34m(1729.864s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 23000 done. Current time:115
+
+[34m(1737.315s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 23100 done. Current time:115.5
+
+[34m(1744.833s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 23200 done. Current time:116
+
+[34m(1752.231s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 23300 done. Current time:116.5
+
+[34m(1759.673s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 23400 done. Current time:117
+
+[34m(1767.162s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 23500 done. Current time:117.5
+
+[34m(1774.565s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 23600 done. Current time:118
+
+[34m(1782.000s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 23700 done. Current time:118.5
+
+[34m(1789.529s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 23800 done. Current time:119
+
+[34m(1796.990s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 23900 done. Current time:119.5
+
+[34m(1804.653s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 24000 done. Current time:120
+
+[34m(1812.131s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 24100 done. Current time:120.5
+
+[34m(1819.612s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 24200 done. Current time:121
+
+[34m(1827.145s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 24300 done. Current time:121.5
+
+[34m(1834.678s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 24400 done. Current time:122
+
+[34m(1842.198s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 24500 done. Current time:122.5
+
+[34m(1849.681s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 24600 done. Current time:123
+
+[34m(1857.140s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 24700 done. Current time:123.5
+
+[34m(1864.655s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 24800 done. Current time:124
+
+[34m(1872.092s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 24900 done. Current time:124.5
+
+[34m(1879.638s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 25000 done. Current time:125
+
+[34m(1887.253s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 25100 done. Current time:125.5
+
+[34m(1894.687s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 25200 done. Current time:126
+
+[34m(1902.151s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 25300 done. Current time:126.5
+
+[34m(1909.675s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 25400 done. Current time:127
+
+[34m(1917.194s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 25500 done. Current time:127.5
+
+[34m(1924.740s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 25600 done. Current time:128
+
+[34m(1932.271s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 25700 done. Current time:128.5
+
+[34m(1939.796s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 25800 done. Current time:129
+
+[34m(1947.335s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 25900 done. Current time:129.5
+
+[34m(1954.935s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 26000 done. Current time:130
+
+[34m(1962.469s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 26100 done. Current time:130.5
+
+[34m(1969.996s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 26200 done. Current time:131
+
+[34m(1977.460s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 26300 done. Current time:131.5
+
+[34m(1984.956s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 26400 done. Current time:132
+
+[34m(1992.440s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 26500 done. Current time:132.5
+
+[34m(1999.953s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 26600 done. Current time:133
+
+[34m(2007.451s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 26700 done. Current time:133.5
+
+[34m(2014.857s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 26800 done. Current time:134
+
+[34m(2022.267s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 26900 done. Current time:134.5
+
+[34m(2029.765s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 27000 done. Current time:135
+
+[34m(2037.276s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 27100 done. Current time:135.5
+
+[34m(2044.778s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 27200 done. Current time:136
+
+[34m(2052.471s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 27300 done. Current time:136.5
+
+[34m(2060.020s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 27400 done. Current time:137
+
+[34m(2067.557s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 27500 done. Current time:137.5
+
+[34m(2075.084s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 27600 done. Current time:138
+
+[34m(2082.613s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 27700 done. Current time:138.5
+
+[34m(2090.311s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 27800 done. Current time:139
+
+[34m(2097.869s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 27900 done. Current time:139.5
+
+[34m(2105.384s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 28000 done. Current time:140
+
+[34m(2112.866s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 28100 done. Current time:140.5
+
+[34m(2120.396s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 28200 done. Current time:141
+
+[34m(2127.938s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 28300 done. Current time:141.5
+
+[34m(2135.325s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 28400 done. Current time:142
+
+[34m(2142.749s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 28500 done. Current time:142.5
+
+[34m(2150.291s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 28600 done. Current time:143
+
+[34m(2157.796s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 28700 done. Current time:143.5
+
+[34m(2165.314s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 28800 done. Current time:144
+
+[34m(2172.824s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 28900 done. Current time:144.5
+
+[34m(2180.421s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 29000 done. Current time:145
+
+[34m(2187.973s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 29100 done. Current time:145.5
+
+[34m(2195.496s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 29200 done. Current time:146
+
+[34m(2203.097s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 29300 done. Current time:146.5
+
+[34m(2210.603s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 29400 done. Current time:147
+
+[34m(2218.041s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 29500 done. Current time:147.5
+
+[34m(2225.467s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 29600 done. Current time:148
+
+[34m(2232.923s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 29700 done. Current time:148.5
+
+[34m(2240.344s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 29800 done. Current time:149
+
+[34m(2247.866s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 29900 done. Current time:149.5
+
+[34m(2255.388s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 30000 done. Current time:150
+
+[34m(2262.846s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 30100 done. Current time:150.5
+
+[34m(2270.340s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 30200 done. Current time:151
+
+[34m(2277.835s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 30300 done. Current time:151.5
+
+[34m(2285.335s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 30400 done. Current time:152
+
+[34m(2292.894s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 30500 done. Current time:152.5
+
+[34m(2300.389s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 30600 done. Current time:153
+
+[34m(2307.923s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 30700 done. Current time:153.5
+
+[34m(2315.427s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 30800 done. Current time:154
+
+[34m(2322.934s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 30900 done. Current time:154.5
+
+[34m(2330.542s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 31000 done. Current time:155
+
+[34m(2337.975s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 31100 done. Current time:155.5
+
+[34m(2345.388s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 31200 done. Current time:156
+
+[34m(2352.822s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 31300 done. Current time:156.5
+
+[34m(2360.275s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 31400 done. Current time:157
+
+[34m(2367.780s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 31500 done. Current time:157.5
+
+[34m(2375.192s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 31600 done. Current time:158
+
+[34m(2382.608s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 31700 done. Current time:158.5
+
+[34m(2390.216s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 31800 done. Current time:159
+
+[34m(2397.708s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 31900 done. Current time:159.5
+
+[34m(2405.298s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 32000 done. Current time:160
+
+[34m(2412.803s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 32100 done. Current time:160.5
+
+[34m(2420.622s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 32200 done. Current time:161
+
+[34m(2428.276s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 32300 done. Current time:161.5
+
+[34m(2435.784s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 32400 done. Current time:162
+
+[34m(2443.321s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 32500 done. Current time:162.5
+
+[34m(2450.789s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 32600 done. Current time:163
+
+[34m(2458.615s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 32700 done. Current time:163.5
+
+[34m(2466.085s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 32800 done. Current time:164
+
+[34m(2473.529s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 32900 done. Current time:164.5
+
+[34m(2481.099s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 33000 done. Current time:165
+
+[34m(2488.780s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 33100 done. Current time:165.5
+
+[34m(2496.352s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 33200 done. Current time:166
+
+[34m(2503.778s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 33300 done. Current time:166.5
+
+[34m(2511.408s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 33400 done. Current time:167
+
+[34m(2518.902s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 33500 done. Current time:167.5
+
+[34m(2526.413s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 33600 done. Current time:168
+
+[34m(2533.959s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 33700 done. Current time:168.5
+
+[34m(2541.505s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 33800 done. Current time:169
+
+[34m(2549.027s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 33900 done. Current time:169.5
+
+[34m(2556.614s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 34000 done. Current time:170
+
+[34m(2564.123s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 34100 done. Current time:170.5
+
+[34m(2571.631s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 34200 done. Current time:171
+
+[34m(2579.077s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 34300 done. Current time:171.5
+
+[34m(2586.520s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 34400 done. Current time:172
+
+[34m(2594.159s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 34500 done. Current time:172.5
+
+[34m(2601.622s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 34600 done. Current time:173
+
+[34m(2609.128s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 34700 done. Current time:173.5
+
+[34m(2616.571s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 34800 done. Current time:174
+
+[34m(2624.024s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 34900 done. Current time:174.5
+
+[34m(2631.620s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 35000 done. Current time:175
+
+[34m(2639.113s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 35100 done. Current time:175.5
+
+[34m(2646.749s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 35200 done. Current time:176
+
+[34m(2654.282s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 35300 done. Current time:176.5
+
+[34m(2661.805s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 35400 done. Current time:177
+
+[34m(2669.555s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 35500 done. Current time:177.5
+
+[34m(2677.119s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 35600 done. Current time:178
+
+[34m(2684.735s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 35700 done. Current time:178.5
+
+[34m(2692.420s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 35800 done. Current time:179
+
+[34m(2699.892s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 35900 done. Current time:179.5
+
+[34m(2707.366s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 36000 done. Current time:180
+
+[34m(2714.780s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 36100 done. Current time:180.5
+
+[34m(2722.194s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 36200 done. Current time:181
+
+[34m(2729.693s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 36300 done. Current time:181.5
+
+[34m(2737.126s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 36400 done. Current time:182
+
+[34m(2744.633s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 36500 done. Current time:182.5
+
+[34m(2752.116s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 36600 done. Current time:183
+
+[34m(2759.685s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 36700 done. Current time:183.5
+
+[34m(2767.191s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 36800 done. Current time:184
+
+[34m(2774.797s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 36900 done. Current time:184.5
+
+[34m(2782.407s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 37000 done. Current time:185
+
+[34m(2789.913s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 37100 done. Current time:185.5
+
+[34m(2797.525s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 37200 done. Current time:186
+
+[34m(2805.130s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 37300 done. Current time:186.5
+
+[34m(2812.740s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 37400 done. Current time:187
+
+[34m(2820.173s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 37500 done. Current time:187.5
+
+[34m(2827.612s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 37600 done. Current time:188
+
+[34m(2835.054s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 37700 done. Current time:188.5
+
+[34m(2842.599s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 37800 done. Current time:189
+
+[34m(2850.043s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 37900 done. Current time:189.5
+
+[34m(2857.523s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 38000 done. Current time:190
+
+[34m(2864.990s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 38100 done. Current time:190.5
+
+[34m(2872.483s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 38200 done. Current time:191
+
+[34m(2880.019s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 38300 done. Current time:191.5
+
+[34m(2887.506s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 38400 done. Current time:192
+
+[34m(2895.038s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 38500 done. Current time:192.5
+
+[34m(2902.585s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 38600 done. Current time:193
+
+[34m(2910.091s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 38700 done. Current time:193.5
+
+[34m(2917.593s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 38800 done. Current time:194
+
+[34m(2925.131s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 38900 done. Current time:194.5
+
+[34m(2932.805s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 39000 done. Current time:195
+
+[34m(2940.318s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 39100 done. Current time:195.5
+
+[34m(2947.750s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 39200 done. Current time:196
+
+[34m(2955.195s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 39300 done. Current time:196.5
+
+[34m(2962.733s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 39400 done. Current time:197
+
+[34m(2970.192s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 39500 done. Current time:197.5
+
+[34m(2977.656s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 39600 done. Current time:198
+
+[34m(2985.102s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 39700 done. Current time:198.5
+
+[34m(2992.621s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 39800 done. Current time:199
+
+[34m(3000.161s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 39900 done. Current time:199.5
+
+[34m(3007.779s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 40000 done. Current time:200
+
+[34m(3015.349s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 40100 done. Current time:200.5
+
+[34m(3022.846s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 40200 done. Current time:201
+
+[34m(3030.498s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 40300 done. Current time:201.5
+
+[34m(3038.002s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 40400 done. Current time:202
+
+[34m(3045.511s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 40500 done. Current time:202.5
+
+[34m(3052.936s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 40600 done. Current time:203
+
+[34m(3060.347s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 40700 done. Current time:203.5
+
+[34m(3067.803s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 40800 done. Current time:204
+
+[34m(3075.260s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 40900 done. Current time:204.5
+
+[34m(3082.802s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 41000 done. Current time:205
+
+[34m(3090.324s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 41100 done. Current time:205.5
+
+[34m(3097.866s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 41200 done. Current time:206
+
+[34m(3105.316s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 41300 done. Current time:206.5
+
+[34m(3112.822s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 41400 done. Current time:207
+
+[34m(3120.315s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 41500 done. Current time:207.5
+
+[34m(3127.809s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 41600 done. Current time:208
+
+[34m(3135.314s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 41700 done. Current time:208.5
+
+[34m(3142.826s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 41800 done. Current time:209
+
+[34m(3150.348s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 41900 done. Current time:209.5
+
+[34m(3158.022s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 42000 done. Current time:210
+
+[34m(3165.555s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 42100 done. Current time:210.5
+
+[34m(3172.991s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 42200 done. Current time:211
+
+[34m(3180.402s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 42300 done. Current time:211.5
+
+[34m(3187.811s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 42400 done. Current time:212
+
+[34m(3195.267s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 42500 done. Current time:212.5
+
+[34m(3202.746s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 42600 done. Current time:213
+
+[34m(3210.212s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 42700 done. Current time:213.5
+
+[34m(3217.621s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 42800 done. Current time:214
+
+[34m(3225.081s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 42900 done. Current time:214.5
+
+[34m(3232.690s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 43000 done. Current time:215
+
+[34m(3240.254s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 43100 done. Current time:215.5
+
+[34m(3247.856s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 43200 done. Current time:216
+
+[34m(3255.382s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 43300 done. Current time:216.5
+
+[34m(3262.951s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 43400 done. Current time:217
+
+[34m(3270.475s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 43500 done. Current time:217.5
+
+[34m(3277.991s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 43600 done. Current time:218
+
+[34m(3285.480s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 43700 done. Current time:218.5
+
+[34m(3292.931s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 43800 done. Current time:219
+
+[34m(3300.331s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 43900 done. Current time:219.5
+
+[34m(3307.852s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 44000 done. Current time:220
+
+[34m(3315.311s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 44100 done. Current time:220.5
+
+[34m(3322.784s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 44200 done. Current time:221
+
+[34m(3330.299s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 44300 done. Current time:221.5
+
+[34m(3337.708s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 44400 done. Current time:222
+
+[34m(3345.254s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 44500 done. Current time:222.5
+
+[34m(3352.780s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 44600 done. Current time:223
+
+[34m(3360.272s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 44700 done. Current time:223.5
+
+[34m(3367.858s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 44800 done. Current time:224
+
+[34m(3375.386s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 44900 done. Current time:224.5
+
+[34m(3383.119s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 45000 done. Current time:225
+
+[34m(3390.646s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 45100 done. Current time:225.5
+
+[34m(3398.160s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 45200 done. Current time:226
+
+[34m(3405.641s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 45300 done. Current time:226.5
+
+[34m(3413.105s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 45400 done. Current time:227
+
+[34m(3420.530s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 45500 done. Current time:227.5
+
+[34m(3428.005s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 45600 done. Current time:228
+
+[34m(3435.435s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 45700 done. Current time:228.5
+
+[34m(3442.942s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 45800 done. Current time:229
+
+[34m(3450.399s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 45900 done. Current time:229.5
+
+[34m(3457.937s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 46000 done. Current time:230
+
+[34m(3465.459s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 46100 done. Current time:230.5
+
+[34m(3472.981s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 46200 done. Current time:231
+
+[34m(3480.555s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 46300 done. Current time:231.5
+
+[34m(3488.182s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 46400 done. Current time:232
+
+[34m(3495.710s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 46500 done. Current time:232.5
+
+[34m(3503.225s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 46600 done. Current time:233
+
+[34m(3510.753s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 46700 done. Current time:233.5
+
+[34m(3518.256s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 46800 done. Current time:234
+
+[34m(3525.734s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 46900 done. Current time:234.5
+
+[34m(3533.250s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 47000 done. Current time:235
+
+[34m(3540.681s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 47100 done. Current time:235.5
+
+[34m(3548.094s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 47200 done. Current time:236
+
+[34m(3555.519s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 47300 done. Current time:236.5
+
+[34m(3563.034s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 47400 done. Current time:237
+
+[34m(3570.509s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 47500 done. Current time:237.5
+
+[34m(3577.967s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 47600 done. Current time:238
+
+[34m(3585.473s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 47700 done. Current time:238.5
+
+[34m(3593.001s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 47800 done. Current time:239
+
+[34m(3600.506s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 47900 done. Current time:239.5
+
+[34m(3608.080s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 48000 done. Current time:240
+
+[34m(3615.693s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 48100 done. Current time:240.5
+
+[34m(3623.193s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 48200 done. Current time:241
+
+[34m(3630.798s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 48300 done. Current time:241.5
+
+[34m(3638.421s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 48400 done. Current time:242
+
+[34m(3645.861s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 48500 done. Current time:242.5
+
+[34m(3653.284s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 48600 done. Current time:243
+
+[34m(3660.699s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 48700 done. Current time:243.5
+
+[34m(3668.131s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 48800 done. Current time:244
+
+[34m(3675.556s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 48900 done. Current time:244.5
+
+[34m(3683.215s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 49000 done. Current time:245
+
+[34m(3690.642s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 49100 done. Current time:245.5
+
+[34m(3698.070s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 49200 done. Current time:246
+
+[34m(3705.593s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 49300 done. Current time:246.5
+
+[34m(3713.125s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 49400 done. Current time:247
+
+[34m(3720.668s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 49500 done. Current time:247.5
+
+[34m(3728.139s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 49600 done. Current time:248
+
+[34m(3735.615s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 49700 done. Current time:248.5
+
+[34m(3743.191s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 49800 done. Current time:249
+
+[34m(3750.695s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 49900 done. Current time:249.5
+
+[34m(3758.278s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 50000 done. Current time:250
+
+[34m(3765.722s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 50100 done. Current time:250.5
+
+[34m(3773.135s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 50200 done. Current time:251
+
+[34m(3780.547s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 50300 done. Current time:251.5
+
+[34m(3788.029s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 50400 done. Current time:252
+
+[34m(3795.447s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 50500 done. Current time:252.5
+
+[34m(3802.931s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 50600 done. Current time:253
+
+[34m(3810.406s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 50700 done. Current time:253.5
+
+[34m(3817.840s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 50800 done. Current time:254
+
+[34m(3825.381s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 50900 done. Current time:254.5
+
+[34m(3832.936s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 51000 done. Current time:255
+
+[34m(3840.436s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 51100 done. Current time:255.5
+
+[34m(3848.065s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 51200 done. Current time:256
+
+[34m(3855.593s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 51300 done. Current time:256.5
+
+[34m(3863.157s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 51400 done. Current time:257
+
+[34m(3870.732s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 51500 done. Current time:257.5
+
+[34m(3878.234s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 51600 done. Current time:258
+
+[34m(3885.891s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 51700 done. Current time:258.5
+
+[34m(3893.303s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 51800 done. Current time:259
+
+[34m(3900.726s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 51900 done. Current time:259.5
+
+[34m(3908.246s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 52000 done. Current time:260
+
+[34m(3915.711s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 52100 done. Current time:260.5
+
+[34m(3923.205s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 52200 done. Current time:261
+
+[34m(3930.682s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 52300 done. Current time:261.5
+
+[34m(3938.137s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 52400 done. Current time:262
+
+[34m(3945.742s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 52500 done. Current time:262.5
+
+[34m(3953.245s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 52600 done. Current time:263
+
+[34m(3960.751s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 52700 done. Current time:263.5
+
+[34m(3968.251s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 52800 done. Current time:264
+
+[34m(3975.843s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 52900 done. Current time:264.5
+
+[34m(3983.466s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 53000 done. Current time:265
+
+[34m(3990.987s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 53100 done. Current time:265.5
+
+[34m(3998.474s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 53200 done. Current time:266
+
+[34m(4005.903s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 53300 done. Current time:266.5
+
+[34m(4013.318s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 53400 done. Current time:267
+
+[34m(4022.291s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 53500 done. Current time:267.5
+
+[34m(4030.870s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 53600 done. Current time:268
+
+[34m(4039.514s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 53700 done. Current time:268.5
+
+[34m(4048.329s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 53800 done. Current time:269
+
+[34m(4058.649s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 53900 done. Current time:269.5
+
+[34m(4067.374s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 54000 done. Current time:270
+
+[34m(4074.885s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 54100 done. Current time:270.5
+
+[34m(4082.423s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 54200 done. Current time:271
+
+[34m(4090.063s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 54300 done. Current time:271.5
+
+[34m(4097.595s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 54400 done. Current time:272
+
+[34m(4105.131s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 54500 done. Current time:272.5
+
+[34m(4112.665s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 54600 done. Current time:273
+
+[34m(4120.165s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 54700 done. Current time:273.5
+
+[34m(4127.705s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 54800 done. Current time:274
+
+[34m(4135.125s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 54900 done. Current time:274.5
+
+[34m(4142.621s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 55000 done. Current time:275
+
+[34m(4150.055s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 55100 done. Current time:275.5
+
+[34m(4158.101s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 55200 done. Current time:276
+
+[34m(4166.982s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 55300 done. Current time:276.5
+
+[34m(4174.601s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 55400 done. Current time:277
+
+[34m(4182.111s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 55500 done. Current time:277.5
+
+[34m(4189.595s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 55600 done. Current time:278
+
+[34m(4197.241s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 55700 done. Current time:278.5
+
+[34m(4204.783s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 55800 done. Current time:279
+
+[34m(4212.283s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 55900 done. Current time:279.5
+
+[34m(4219.908s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 56000 done. Current time:280
+
+[34m(4227.491s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 56100 done. Current time:280.5
+
+[34m(4235.051s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 56200 done. Current time:281
+
+[34m(4242.556s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 56300 done. Current time:281.5
+
+[34m(4250.015s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 56400 done. Current time:282
+
+[34m(4257.451s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 56500 done. Current time:282.5
+
+[34m(4264.919s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 56600 done. Current time:283
+
+[34m(4272.475s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 56700 done. Current time:283.5
+
+[34m(4279.934s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 56800 done. Current time:284
+
+[34m(4287.534s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 56900 done. Current time:284.5
+
+[34m(4295.131s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 57000 done. Current time:285
+
+[34m(4302.808s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 57100 done. Current time:285.5
+
+[34m(4310.344s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 57200 done. Current time:286
+
+[34m(4317.854s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 57300 done. Current time:286.5
+
+[34m(4325.377s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 57400 done. Current time:287
+
+[34m(4332.874s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 57500 done. Current time:287.5
+
+[34m(4340.389s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 57600 done. Current time:288
+
+[34m(4347.898s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 57700 done. Current time:288.5
+
+[34m(4355.460s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 57800 done. Current time:289
+
+[34m(4362.985s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 57900 done. Current time:289.5
+
+[34m(4370.555s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 58000 done. Current time:290
+
+[34m(4378.027s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 58100 done. Current time:290.5
+
+[34m(4385.464s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 58200 done. Current time:291
+
+[34m(4392.903s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 58300 done. Current time:291.5
+
+[34m(4400.331s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 58400 done. Current time:292
+
+[34m(4407.853s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 58500 done. Current time:292.5
+
+[34m(4415.310s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 58600 done. Current time:293
+
+[34m(4422.775s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 58700 done. Current time:293.5
+
+[34m(4430.311s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 58800 done. Current time:294
+
+[34m(4437.878s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 58900 done. Current time:294.5
+
+[34m(4445.476s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 59000 done. Current time:295
+
+[34m(4453.011s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 59100 done. Current time:295.5
+
+[34m(4460.513s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 59200 done. Current time:296
+
+[34m(4468.054s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 59300 done. Current time:296.5
+
+[34m(4475.596s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 59400 done. Current time:297
+
+[34m(4483.175s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 59500 done. Current time:297.5
+
+[34m(4490.632s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 59600 done. Current time:298
+
+[34m(4498.158s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 59700 done. Current time:298.5
+
+[34m(4505.577s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 59800 done. Current time:299
+
+[34m(4513.011s) MPI Rank 0 - measurer.h:175 -->
+[0mStep 59900 done. Current time:299.5
+
