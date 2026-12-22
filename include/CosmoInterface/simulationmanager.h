@@ -242,7 +242,7 @@ namespace TempLat
 
       // SU(2) gauge fields (Each component of the gauge field, and their conjugate momenta)
       if constexpr (Model::NSU2 > 0)
-        totalBytes += 2 * Model::NSU2 * NDim * 4 * model.fldSU2(0_c)(1_c)(1_c).getMemoryManager()->bytes();
+        totalBytes += 2 * Model::NSU2 * NDim * 3.5 * model.fldSU2(0_c)(1_c)(1_c).getMemoryManager()->bytes();
 
       // SU(2) doublet fields (phi and pi for each component of the doublet)
       if constexpr (Model::NSU2Doublet > 0)
