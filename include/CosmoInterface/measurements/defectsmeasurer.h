@@ -52,7 +52,7 @@ namespace TempLat
         T norm, norm2, varnorm;
         norm = average(sqrt(Total(i, 0, Model::Ns - 1, pow<2>(model.fldS(i));)));
         norm2 = average(Total(i, 0, Model::Ns - 1, pow<2>(model.fldS(i));));
-        varnorm = pow<2>(norm) - norm2;
+        varnorm = norm2 - pow<2>(norm);
 
         normOut.addAverage(t);
         normOut.addAverage(norm);
